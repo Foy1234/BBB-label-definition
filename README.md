@@ -14,11 +14,18 @@ code/
   stage6/        PAMPA-domain cross-fitted Platt calibration
   audits/        Raw B3DB evidence reconstruction and full-InChIKey structural identity audit
   validation/    Evaluation-set identity and overlap audit
+    revision/    Reviewer-requested additional analyses
+
 
 data/
   raw/           BBBP, B3DB, and NCATS/PubChem source snapshots
   frozen/        Immutable analysis inputs used by the manuscript workflow
   derived/       Training targets and conditional-permutation targets
+
+result_revision/
+  revision/    Channel ablation, shrinkage sensitivity,
+               covariate-adjusted fragment analysis,
+               and extended PAMPA calibration
 
 results/
   stage1/ ... stage6/
