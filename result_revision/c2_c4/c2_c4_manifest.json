@@ -1,0 +1,12 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "full_integrated_max_abs_difference": 8.129608097817709e-13,
+  "consensus_sha256": "51d09eea4e6a1659ea7820a93f5f63880161645c3bab8f7f9f93007bdbc9849a",
+  "labels_sha256": "ea6b31d500e1f04384952a096fabdf4e9ce3e0bd9533587442c542946f432c89",
+  "n_train_pool": 1234,
+  "n_common_train": 1157,
+  "n_test": 291
+}

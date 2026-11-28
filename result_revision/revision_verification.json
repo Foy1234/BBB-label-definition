@@ -1,0 +1,41 @@
+{
+  "original_scientific_files_verified_against_v1_0_zip": 392,
+  "original_verify_release": "PASS",
+  "revision_launcher_replay": "PASS",
+  "revision_csv_outputs_reproduced": 28,
+  "matched_revision_csvs": [
+    "c2_c4/c4_input_hashes.csv",
+    "c2_c4/c2_ablation_vectors.csv",
+    "c2_c4/c4_table_S6c.csv",
+    "c2_c4/c4_table_S6a.csv",
+    "c2_c4/c2_coverage.csv",
+    "c2_c4/c2_table_S5a.csv",
+    "c2_c4/c2_ablation_trace.csv",
+    "c2_c4/c4_molecule_sensitivity.csv",
+    "c2_c4/c4_table_S6b.csv",
+    "c2_c4/c2_ablation_parameters.csv",
+    "c2_c4/c4_table_S6d.csv",
+    "c14_c17/c17_oof_predictions.csv",
+    "c14_c17/c17_metric_summary.csv",
+    "c14_c17/c14_bootstrap.csv",
+    "c14_c17/c17_brier_differences_by_split.csv",
+    "c14_c17/c17_ece_differences_by_split.csv",
+    "c14_c17/c17_per_split_metrics.csv",
+    "c14_c17/c14_vif.csv",
+    "c14_c17/c17_fold_assignments.csv",
+    "c14_c17/c14_inputs.csv",
+    "c14_c17/c14_models.csv",
+    "c14_c17/c17_fold_calibrator_parameters.csv",
+    "c14_c17/c14_scaffold_cluster_sensitivity.csv",
+    "c14_c17/c17_prevalence_baseline_per_split.csv",
+    "c14_c17/c17_brier_difference_summary.csv",
+    "c14_c17/c14_coefficients.csv",
+    "c14_c17/c14_descriptor_by_fragment.csv",
+    "c14_c17/c17_raw_metrics.csv"
+  ],
+  "comparison_tolerance": {
+    "rtol": 1e-09,
+    "atol": 1e-12
+  },
+  "scope": "Original model training was not rerun; revision replay uses frozen archived predictions and target refits/calibrators only."
+}

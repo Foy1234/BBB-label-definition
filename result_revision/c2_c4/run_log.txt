@@ -1,0 +1,17 @@
+C2 full target error 8.129608097817709e-13
+    reference    expanded  ...  mean_abs_all  max_abs_outside_coverage
+0        B3DB   B3DB_BBBP  ...      0.001113                  0.000000
+1        B3DB  B3DB_logBB  ...      0.014901                  0.000000
+2  B3DB_logBB        full  ...      0.001373                  0.010979
+3   B3DB_BBBP        full  ...      0.014675                  0.000759
+4        B3DB        full  ...      0.014720                  0.000000
+
+[5 rows x 7 columns]
+encoder  shrinkage   n  mean_score_range  mean_rank_range  top10_changes  top20_changes
+    xgb       0.01 291          0.022835         6.058419              3              4
+    xgb       0.10 291          0.069966         8.965636              7              9
+    xgb       1.00 291          0.162662        12.673540              9             11
+   gine       0.01 291          0.053827        16.013746             14             21
+   gine       0.10 291          0.090210        16.137457             14             19
+   gine       1.00 291          0.196695        20.501718             22             28
+PASS

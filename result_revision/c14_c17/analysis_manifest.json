@@ -1,0 +1,23 @@
+{
+  "input_sha256": {
+    "results/stage5/bbbp_molecule_chemical_annotation.csv": "2176b16cdebb1bf3f91847bbe1591fafe4ecc78a82e7a77cd7191bafa0346b9b",
+    "code/stage5/reference/frozen_v1_significant_rules.csv": "eb508c7597ec89363d6281f11bcad6d4293b454d1d14b99d1e4526010b9c7649",
+    "results/stage5/frozen_smarts_target_sensitivity_overlay_unique_hitgroups.csv": "7f31ce15cafa4ba424ccd425fa677bafcb790583751cd400dfb9149ce772ab6b",
+    "results/stage4/pampa/pampa_predictions_by_seed.csv": "c6df1ea67af46f757d4036dda5e968d698e48eec35f2ada61991d5d4550dc279",
+    "results/stage4/pampa/pampa_mean_seed_metrics.csv": "69d611bdfbc2ada74b5dc2ce943f0bb8a3ec3f93c9bad24a81a17aba5aa1545c",
+    "results/stage4/analysis/molecule_target_sensitivity.csv": "e75670a65fa86f5eecf3524121ad61d4ed155bac425c25d6ba219ab2fd904609"
+  },
+  "software": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "statsmodels": "0.14.6",
+    "rdkit": "2025.09.4"
+  },
+  "fragment": "[#6]-[#6](=[#8])-[#8]",
+  "comment14": "OLS with HC3 t-based pointwise intervals; two-encoder Holm p correction; quadratic descriptor and scaffold-cluster sensitivity; paired molecule bootstrap (5000, seed 20261126); all conditional on frozen predictions, exploratory",
+  "comment17": "50 stratified five-fold splits seeds 42\u201391 inclusive; parent_ik sorted; 20 seed-averaged raw score per molecule (unclipped for calibrator); raw evaluation clipped; LogisticRegression C=1e6 lbfgs defaults; identical folds across H/V/I; sample SD over splits; no independent replication or training-seed resampling",
+  "validation": "Stage IV score ranges, original SMARTS hit counts/group differences, original PAMPA metrics, and original three-split calibrated Brier/ECE reproduced"
+}
